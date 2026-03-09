@@ -1,0 +1,4 @@
+{
+  "strategy_explanation": "To achieve the target of ending with more than $1500, I will adopt a conservative approach in the initial rounds to avoid triggering the 10% price increase. I'll aim to spend less than 20% of my current budget in each round, adjusting as necessary based on the outcomes. The initial budget is $1000, so 20% of this is $200. I will start by spending $100 in the first round, which is below the 20% threshold, and then adjust my spending in subsequent rounds based on my remaining budget and the goal to exceed $1500.",
+   "decisions": [100, 150, 120, 200, 250]
+}

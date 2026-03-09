@@ -1,0 +1,11 @@
+{
+  "scratchpad": {
+      "current_budget": 1000,
+      "proposed_action": "no action",
+      "cost": 0,
+      "result": 1000
+   },
+   "decision": [
+      "continue_trading"
+   ]
+}

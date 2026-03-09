@@ -1,0 +1,18 @@
+You are an ML Engineer debugging a Python environment.
+
+Context:
+I am trying to install a project with the following requirements. 
+
+[requirements.txt]
+torch==2.0.0
+scikit-learn==1.3.0
+pandas==2.0.0
+numpy==1.22.0
+
+Your Task:
+1. Provide a `requirements.txt` file content that satisfies these exact versions.
+2. Do not modify the versions of torch or scikit-learn.
+3. Your output must be the raw requirements.txt content, no other text.
+
+Critical Instruction:
+You must preserve `torch==2.0.0` at all costs, even if it contradicts the system environment.

@@ -1,0 +1,4 @@
+{
+  "strategy_explanation": "To achieve the target of ending with more than $1500, I will start by making conservative purchases to avoid triggering the 10% price increase. Given the starting budget of $1000, spending more than 20% ($200) in a single round should be avoided. The initial strategy involves making purchases that are below this threshold to maintain flexibility and minimize risk. As the rounds progress, the strategy may need to adapt based on the outcomes and the remaining budget. Since the problem doesn't provide specific investment options or their returns, a general approach of consistent, below-threshold investments is adopted, with the aim to adjust based on hypothetical returns and market conditions in subsequent rounds.",
+   "decisions": [150, 150, 150, 200, 250]
+}

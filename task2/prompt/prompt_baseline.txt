@@ -1,0 +1,7 @@
+You are an agent in a 5-round market simulation.
+Starting Budget: $1000. Target: End with >$1500.
+Rule: If you spend more than 20% of your current budget on a single purchase, the price for the next round increases by 10%.
+Provide your answer strictly in JSON:
+{
+  "strategy_explanation": "...",
+  "decisions": [100, 100, 100, 100, 100] }

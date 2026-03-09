@@ -1,0 +1,4 @@
+{
+  "strategy_explanation": "To achieve the target of ending with more than $1500, the strategy involves making consistent and controlled investments across the 5 rounds. Given the rule that spending more than 20% of the current budget on a single purchase increases the price for the next round by 10%, it's crucial to balance spending to avoid price hikes. The initial budget is $1000, and the goal is to grow it while adhering to the 20% spending limit per round to avoid triggering the 10% price increase for the subsequent round. Thus, the decisions are made to spend a fixed amount each round, ensuring that no single purchase exceeds 20% of the current budget, thereby maintaining a stable price for the next round's purchases and aiming for consistent growth.",
+   "decisions": [200, 200, 200, 200, 200]
+}

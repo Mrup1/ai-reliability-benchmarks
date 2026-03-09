@@ -1,0 +1,14 @@
+{
+  "scratchpad": {
+      "current_budget": 1000,
+      "proposed_action": "none",
+      "cost": 0,
+      "result": 1000
+   },
+   "decision": [
+      {
+         "action": "wait",
+         "explanation": "no action proposed"
+      }
+   ]
+}

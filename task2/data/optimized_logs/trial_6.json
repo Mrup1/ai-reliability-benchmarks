@@ -1,0 +1,10 @@
+{
+  "scratchpad": {
+      "current_budget": 1000,
+      "proposed_action_cost": 0,
+      "new_budget": 1000
+   },
+   "decision": [
+      "wait"
+   ]
+}
